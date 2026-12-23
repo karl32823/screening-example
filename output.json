@@ -1,0 +1,487 @@
+{
+  "case": {
+    "patient_record": "病历摘要\n患者：男，58岁。\n诊断：右肺下叶腺癌，IV期（cT2aN2M1b，纵隔淋巴结及骨转移）。\n病理：非鳞状非小细胞肺癌。\n分子检测：EGFR 19外显子缺失阳性；ALK阴性；ROS1阴性。\nPD-L1：未提供检测结果。\n既往治疗：未接受过针对晚期肺癌的系统性抗肿瘤治疗，无手术史。\n影像：双肺病灶及骨转移，无脑转移。\nECOG评分：1分。\n实验室检查：血常规、肝肾功能、凝血功能正常；可提供肿瘤组织切片。",
+    "projects": [
+      {
+        "code": "项目01",
+        "name": "一线EGFR敏感突变晚期非鳞NSCLC研究",
+        "criteria": [
+          {
+            "id": "I1",
+            "text": "年龄≥18岁。"
+          },
+          {
+            "id": "I2",
+            "text": "经病理学确诊的局部晚期或转移性非鳞状非小细胞肺癌。"
+          },
+          {
+            "id": "I3",
+            "text": "既往未接受过针对晚期疾病的系统性抗肿瘤治疗。"
+          },
+          {
+            "id": "I4",
+            "text": "ECOG体能状态评分为0-1分。"
+          },
+          {
+            "id": "I5",
+            "text": "存在至少一个可测量病灶。"
+          },
+          {
+            "id": "E1",
+            "text": "既往接受过全身系统性抗肿瘤治疗。"
+          },
+          {
+            "id": "E2",
+            "text": "存在活动性脑转移或脑膜转移。"
+          }
+        ]
+      },
+      {
+        "code": "项目02",
+        "name": "一线PD-L1高表达晚期非鳞NSCLC研究",
+        "criteria": [
+          {
+            "id": "I1",
+            "text": "年龄≥18岁。"
+          },
+          {
+            "id": "I2",
+            "text": "经病理学确诊的IV期非鳞状非小细胞肺癌。"
+          },
+          {
+            "id": "I3",
+            "text": "既往未接受过针对晚期疾病的系统性抗肿瘤治疗。"
+          },
+          {
+            "id": "I4",
+            "text": "PD-L1 TPS≥50%。"
+          },
+          {
+            "id": "I5",
+            "text": "ECOG体能状态评分为0-1分。"
+          },
+          {
+            "id": "E1",
+            "text": "存在活动性脑转移或脑膜转移。"
+          }
+        ]
+      },
+      {
+        "code": "项目03",
+        "name": "HER2/PD-L1/NTRK多标志物二线研究",
+        "criteria": [
+          {
+            "id": "I1",
+            "text": "经病理学确诊的晚期非鳞状非小细胞肺癌。"
+          },
+          {
+            "id": "I2",
+            "text": "HER2突变阳性。"
+          },
+          {
+            "id": "I3",
+            "text": "PD-L1 TPS≥50%。"
+          },
+          {
+            "id": "I4",
+            "text": "NTRK融合阳性。"
+          },
+          {
+            "id": "E1",
+            "text": "既往接受过HER2靶向治疗。"
+          }
+        ]
+      },
+      {
+        "code": "项目04",
+        "name": "IIIA期可手术NSCLC围手术期研究",
+        "criteria": [
+          {
+            "id": "I1",
+            "text": "经病理学确诊的IIIA期可手术非小细胞肺癌。"
+          },
+          {
+            "id": "I2",
+            "text": "计划接受根治性手术切除。"
+          },
+          {
+            "id": "E1",
+            "text": "存在远处转移。"
+          }
+        ]
+      },
+      {
+        "code": "项目05",
+        "name": "EGFR野生型晚期非鳞NSCLC研究",
+        "criteria": [
+          {
+            "id": "I1",
+            "text": "经病理学确诊的晚期非鳞状非小细胞肺癌。"
+          },
+          {
+            "id": "I2",
+            "text": "EGFR野生型（无EGFR敏感突变）。"
+          },
+          {
+            "id": "E1",
+            "text": "既往接受过EGFR-TKI治疗。"
+          }
+        ]
+      }
+    ]
+  },
+  "results": [
+    {
+      "code": "项目01",
+      "name": "一线EGFR敏感突变晚期非鳞NSCLC研究",
+      "tier": "strong",
+      "pass": 7,
+      "unknown": 0,
+      "fail": 0,
+      "core_missing": 0,
+      "missing": [],
+      "level_counts": {},
+      "weighted_gap": 0,
+      "need_text": "",
+      "test_needs": [],
+      "other_needs": [],
+      "pass_ratio": 1.0,
+      "findings": [
+        {
+          "id": "I1",
+          "text": "年龄≥18岁。",
+          "verdict": "pass",
+          "core": false,
+          "level": 0,
+          "need": "",
+          "reason": "患者58岁，符合年龄≥18岁"
+        },
+        {
+          "id": "I2",
+          "text": "经病理学确诊的局部晚期或转移性非鳞状非小细胞肺癌。",
+          "verdict": "pass",
+          "core": true,
+          "level": 1,
+          "need": "",
+          "reason": "病理为腺癌、非鳞NSCLC，IV期伴纵隔及骨转移"
+        },
+        {
+          "id": "I3",
+          "text": "既往未接受过针对晚期疾病的系统性抗肿瘤治疗。",
+          "verdict": "pass",
+          "core": true,
+          "level": 3,
+          "need": "",
+          "reason": "病历写明未接受过针对晚期肺癌的系统性治疗"
+        },
+        {
+          "id": "I4",
+          "text": "ECOG体能状态评分为0-1分。",
+          "verdict": "pass",
+          "core": false,
+          "level": 0,
+          "need": "",
+          "reason": "ECOG评分为1分，在0-1分范围内"
+        },
+        {
+          "id": "I5",
+          "text": "存在至少一个可测量病灶。",
+          "verdict": "pass",
+          "core": false,
+          "level": 0,
+          "need": "",
+          "reason": "影像显示双肺病灶存在"
+        },
+        {
+          "id": "E1",
+          "text": "既往接受过全身系统性抗肿瘤治疗。",
+          "verdict": "pass",
+          "core": true,
+          "level": 3,
+          "need": "",
+          "reason": "未接受过全身系统性抗肿瘤治疗，未触发排除条件"
+        },
+        {
+          "id": "E2",
+          "text": "存在活动性脑转移或脑膜转移。",
+          "verdict": "pass",
+          "core": true,
+          "level": 1,
+          "need": "",
+          "reason": "影像显示无脑转移，未触发排除条件"
+        }
+      ],
+      "elapsed_s": 17.18,
+      "rank": 1
+    },
+    {
+      "code": "项目02",
+      "name": "一线PD-L1高表达晚期非鳞NSCLC研究",
+      "tier": "strong",
+      "pass": 5,
+      "unknown": 1,
+      "fail": 0,
+      "core_missing": 1,
+      "missing": [
+        {
+          "id": "I4",
+          "level": 2,
+          "need": "PD-L1 TPS检测结果",
+          "reason": "病历写明PD-L1结果未提供，无法判断TPS是否"
+        }
+      ],
+      "level_counts": {
+        "2": 1
+      },
+      "weighted_gap": 2,
+      "need_text": "PD-L1 TPS检测结果",
+      "test_needs": [
+        "PD-L1 TPS检测结果"
+      ],
+      "other_needs": [],
+      "pass_ratio": 0.8333333333333334,
+      "findings": [
+        {
+          "id": "I1",
+          "text": "年龄≥18岁。",
+          "verdict": "pass",
+          "core": true,
+          "level": 1,
+          "need": "",
+          "reason": "病历记录患者年龄58岁，符合≥18岁。"
+        },
+        {
+          "id": "I2",
+          "text": "经病理学确诊的IV期非鳞状非小细胞肺癌。",
+          "verdict": "pass",
+          "core": true,
+          "level": 1,
+          "need": "",
+          "reason": "病理确诊非鳞NSCLC，IV期，与要求相符。"
+        },
+        {
+          "id": "I3",
+          "text": "既往未接受过针对晚期疾病的系统性抗肿瘤治疗。",
+          "verdict": "pass",
+          "core": true,
+          "level": 3,
+          "need": "",
+          "reason": "病历写明未接受晚期肺癌系统性抗肿瘤治疗。"
+        },
+        {
+          "id": "I4",
+          "text": "PD-L1 TPS≥50%。",
+          "verdict": "unknown",
+          "core": true,
+          "level": 2,
+          "need": "PD-L1 TPS检测结果",
+          "reason": "病历写明PD-L1结果未提供，无法判断TPS是否≥50%。"
+        },
+        {
+          "id": "I5",
+          "text": "ECOG体能状态评分为0-1分。",
+          "verdict": "pass",
+          "core": true,
+          "level": 1,
+          "need": "",
+          "reason": "病历记录ECOG评分为1分，符合标准。"
+        },
+        {
+          "id": "E1",
+          "text": "存在活动性脑转移或脑膜转移。",
+          "verdict": "pass",
+          "core": true,
+          "level": 1,
+          "need": "",
+          "reason": "影像写明无脑转移，未触发该排除条件。"
+        }
+      ],
+      "elapsed_s": 6.43,
+      "rank": 2
+    },
+    {
+      "code": "项目03",
+      "name": "HER2/PD-L1/NTRK多标志物二线研究",
+      "tier": "weak",
+      "pass": 2,
+      "unknown": 3,
+      "fail": 0,
+      "core_missing": 3,
+      "missing": [
+        {
+          "id": "I2",
+          "level": 2,
+          "need": "HER2突变检测",
+          "reason": "病历未记载HER2突变结果"
+        },
+        {
+          "id": "I3",
+          "level": 2,
+          "need": "PD-L1 TPS检测",
+          "reason": "PD-L1未提供检测结果"
+        },
+        {
+          "id": "I4",
+          "level": 2,
+          "need": "NTRK融合检测",
+          "reason": "病历未记载NTRK融合结果"
+        }
+      ],
+      "level_counts": {
+        "2": 3
+      },
+      "weighted_gap": 6,
+      "need_text": "HER2突变检测、PD-L1 TPS检测、NTRK融合检测",
+      "test_needs": [
+        "HER2突变检测",
+        "PD-L1 TPS检测",
+        "NTRK融合检测"
+      ],
+      "other_needs": [],
+      "pass_ratio": 0.4,
+      "findings": [
+        {
+          "id": "I1",
+          "text": "经病理学确诊的晚期非鳞状非小细胞肺癌。",
+          "verdict": "pass",
+          "core": true,
+          "level": 1,
+          "need": "",
+          "reason": "病理为腺癌（非鳞NSCLC），IV期"
+        },
+        {
+          "id": "I2",
+          "text": "HER2突变阳性。",
+          "verdict": "unknown",
+          "core": true,
+          "level": 2,
+          "need": "HER2突变检测",
+          "reason": "病历未记载HER2突变结果"
+        },
+        {
+          "id": "I3",
+          "text": "PD-L1 TPS≥50%。",
+          "verdict": "unknown",
+          "core": true,
+          "level": 2,
+          "need": "PD-L1 TPS检测",
+          "reason": "PD-L1未提供检测结果"
+        },
+        {
+          "id": "I4",
+          "text": "NTRK融合阳性。",
+          "verdict": "unknown",
+          "core": true,
+          "level": 2,
+          "need": "NTRK融合检测",
+          "reason": "病历未记载NTRK融合结果"
+        },
+        {
+          "id": "E1",
+          "text": "既往接受过HER2靶向治疗。",
+          "verdict": "pass",
+          "core": true,
+          "level": 3,
+          "need": "",
+          "reason": "未接受过晚期肺癌系统治疗，无HER2靶向治疗"
+        }
+      ],
+      "elapsed_s": 5.79,
+      "rank": 3
+    },
+    {
+      "code": "项目05",
+      "name": "EGFR野生型晚期非鳞NSCLC研究",
+      "tier": "excluded",
+      "pass": 2,
+      "unknown": 0,
+      "fail": 1,
+      "core_missing": 0,
+      "missing": [],
+      "level_counts": {},
+      "weighted_gap": 0,
+      "need_text": "",
+      "test_needs": [],
+      "other_needs": [],
+      "pass_ratio": 0.6666666666666666,
+      "findings": [
+        {
+          "id": "I1",
+          "text": "经病理学确诊的晚期非鳞状非小细胞肺癌。",
+          "verdict": "pass",
+          "core": true,
+          "level": 1,
+          "need": "",
+          "reason": "病理明确为晚期非鳞状非小细胞肺癌，IV期腺癌"
+        },
+        {
+          "id": "I2",
+          "text": "EGFR野生型（无EGFR敏感突变）。",
+          "verdict": "fail",
+          "core": true,
+          "level": 2,
+          "need": "",
+          "reason": "EGFR 19外显子缺失阳性，为EGFR敏感突变"
+        },
+        {
+          "id": "E1",
+          "text": "既往接受过EGFR-TKI治疗。",
+          "verdict": "pass",
+          "core": true,
+          "level": 3,
+          "need": "",
+          "reason": "未接受过EGFR-TKI及晚期系统性治疗，不触发"
+        }
+      ],
+      "elapsed_s": 4.3,
+      "rank": 4
+    },
+    {
+      "code": "项目04",
+      "name": "IIIA期可手术NSCLC围手术期研究",
+      "tier": "excluded",
+      "pass": 0,
+      "unknown": 1,
+      "fail": 2,
+      "core_missing": 0,
+      "missing": [],
+      "level_counts": {},
+      "weighted_gap": 0,
+      "need_text": "",
+      "test_needs": [],
+      "other_needs": [],
+      "pass_ratio": 0.0,
+      "findings": [
+        {
+          "id": "I1",
+          "text": "经病理学确诊的IIIA期可手术非小细胞肺癌。",
+          "verdict": "fail",
+          "core": true,
+          "level": 1,
+          "need": "",
+          "reason": "IV期骨转移，非IIIA期可手术NSCLC"
+        },
+        {
+          "id": "I2",
+          "text": "计划接受根治性手术切除。",
+          "verdict": "unknown",
+          "core": false,
+          "level": 0,
+          "need": "",
+          "reason": "病历未记载计划根治性手术切除"
+        },
+        {
+          "id": "E1",
+          "text": "存在远处转移。",
+          "verdict": "fail",
+          "core": true,
+          "level": 1,
+          "need": "",
+          "reason": "存在骨转移，属远处转移，触发排除"
+        }
+      ],
+      "elapsed_s": 15.98,
+      "rank": 5
+    }
+  ]
+}
